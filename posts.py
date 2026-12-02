@@ -17,9 +17,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "assets", "posts")
 N = 6
 UA = {"User-Agent": "ilia-ae-profile-bot/1.0"}
-FEEDS = {"en": ("https://ilia.ae/en/feed/", "README.md"), "ru": ("https://ilia.ae/feed/", "README.ru.md")}
+FEEDS = {"en": ("https://ilia.ae/en/feed/", "README.md"), "ru": ("https://ilia.ae/feed/", "README.ru.md"),
+         # the site has no zh/ar articles: those pages show the English feed with a localised date
+         "zh": ("https://ilia.ae/en/feed/", "README.zh.md"), "ar": ("https://ilia.ae/en/feed/", "README.ar.md")}
 MONTHS = {"en": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(),
-          "ru": "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split()}
+          "ru": "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split(),
+          "zh": [f"{m}月" for m in range(1, 13)],
+          "ar": "يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر".split()}
 START, END = "<!-- BLOG-POST-LIST:START -->", "<!-- BLOG-POST-LIST:END -->"
 
 
@@ -55,7 +59,10 @@ def items(lang):
         d = parsedate_to_datetime(it.findtext("pubDate"))
         cats = [c.text for c in it.findall("category") if c.text]
         out.append(dict(title=html.unescape(it.findtext("title")).strip(), link=it.findtext("link").strip(),
-                        date=f"{d.day} {MONTHS[lang][d.month - 1]} {d.year}", cat=cats[0] if cats else ""))
+                        date=(f"{d.year}年{d.month}月{d.day}日" if lang == "zh"
+                              # RLE..PDF keeps "2 ديسمبر 2026" in Arabic order inside the LTR card line
+                              else f"\u202b{d.day} {MONTHS[lang][d.month - 1]} {d.year}\u202c" if lang == "ar"
+                              else f"{d.day} {MONTHS[lang][d.month - 1]} {d.year}"), cat=cats[0] if cats else ""))
     return out
 
 
@@ -137,4 +144,6 @@ def update(lang):
 
 if __name__ == "__main__":
     for lang in FEEDS:
+        if not os.path.exists(os.path.join(HERE, FEEDS[lang][1])):
+            continue
         print(lang, "updated" if update(lang) else "unchanged")

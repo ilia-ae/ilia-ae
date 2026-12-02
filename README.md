@@ -1,4 +1,4 @@
-<p align="right"><b>English</b> · <a href="README.ru.md">Русский</a></p>
+<p align="right"><b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.zh.md">中文</a> · <a href="README.ar.md">العربية</a></p>
 
 <p align="center">
 <a href="https://ilia.ae/en/home/"><img src="https://capsule-render.vercel.app/api?type=waving&color=1B4DD1&height=180&section=header&text=Ilia%20Arestov&fontColor=ffffff&fontSize=50&desc=ilia.ae&descSize=20&descAlignY=74&animation=fadeIn" alt="Ilia Arestov · ilia.ae · Fractional CTO" width="100%"/></a>
@@ -67,7 +67,7 @@
 <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS"/></a>
 <a href="https://ilia.ae/en/blog/digital/vendor-lock-in-audit/"><img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/></a>
 <a href="https://azure.microsoft.com/"><img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure"/></a>
-<a href="https://workers.cloudflare.com/"><img src="https://img.shields.io/badge/Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Workers"/></a>
+<a href="https://ilia.ae/en/blog/digital/pre-llm-shopping-advice-chatbot-warlock/"><img src="https://img.shields.io/badge/Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Workers"/></a>
 <a href="https://ilia.ae/en/blog/infosec/nuke-device-remote-android-wipe-firebase/"><img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/></a>
 <a href="https://selectel.ru/"><img src="https://img.shields.io/badge/Selectel-E5262A?style=for-the-badge" alt="Selectel"/></a>
 </p>
@@ -79,7 +79,7 @@
 <a href="https://ilia.ae/en/blog/digital/bare-metal-to-production-infrastructure-as-code/"><img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/></a>
 <a href="https://ilia.ae/en/blog/digital/ceph-or-zfs/"><img src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox VE"/></a>
 <a href="https://www.proxmox.com/en/products/proxmox-backup-server/overview"><img src="https://img.shields.io/badge/Proxmox%20Backup%20Server-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox Backup Server"/></a>
-<a href="https://www.vmware.com/products/cloud-infrastructure/esxi-and-esx"><img src="https://img.shields.io/badge/VMware%20ESXi-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware ESXi"/></a>
+<a href="https://ilia.ae/en/blog/infosec/secure-perimeter-2019-gateway-workload-standby/"><img src="https://img.shields.io/badge/VMware%20ESXi-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware ESXi"/></a>
 <a href="https://ilia.ae/en/blog/digital/kubernetes-cluster-on-your-own-hardware/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/></a>
 <a href="https://ilia.ae/en/blog/infosec/ansible-wsl-ssh-key-management-docker-semaphore/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/></a>
 <a href="https://linuxcontainers.org/lxc/"><img src="https://img.shields.io/badge/LXC-333333?style=for-the-badge&logo=linuxcontainers&logoColor=white" alt="LXC"/></a>
@@ -130,7 +130,7 @@
 <a href="https://ilia.ae/en/blog/infosec/wireguard-yubikey-manager-hardware-backed-vpn-security/"><img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard"/></a>
 <a href="https://ilia.ae/en/?p=9428"><img src="https://img.shields.io/badge/ZeroTier-FFB441?style=for-the-badge&logo=zerotier&logoColor=black" alt="ZeroTier"/></a>
 <a href="https://opnsense.org"><img src="https://img.shields.io/badge/OPNsense-D94F00?style=for-the-badge&logo=opnsense&logoColor=white" alt="OPNsense"/></a>
-<a href="https://www.pfsense.org/"><img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense"/></a>
+<a href="https://ilia.ae/en/blog/infosec/secure-perimeter-2019-gateway-workload-standby/"><img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense"/></a>
 <a href="https://mikrotik.com"><img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik"/></a>
 <a href="https://netfilter.org/projects/nftables/"><img src="https://img.shields.io/badge/nftables-3A3A3A?style=for-the-badge" alt="nftables"/></a>
 <a href="https://www.torproject.org/"><img src="https://img.shields.io/badge/Tor-7D4698?style=for-the-badge&logo=torproject&logoColor=white" alt="Tor"/></a>
@@ -147,9 +147,9 @@
 <a href="https://www.openssl.org"><img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white" alt="OpenSSL"/></a>
 <a href="https://ilia.ae/en/blog/infosec/vault-approver-vaultwarden-login/"><img src="https://img.shields.io/badge/Vaultwarden-175DDC?style=for-the-badge&logo=vaultwarden&logoColor=white" alt="Vaultwarden"/></a>
 <a href="https://wazuh.com/"><img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge" alt="Wazuh"/></a>
-<a href="https://suricata.io/"><img src="https://img.shields.io/badge/Suricata-EF7D00?style=for-the-badge" alt="Suricata"/></a>
+<a href="https://ilia.ae/en/blog/infosec/network-traffic-vs-logs-dns-tunnels-entropy/"><img src="https://img.shields.io/badge/Suricata-EF7D00?style=for-the-badge" alt="Suricata"/></a>
 <a href="https://keylime.dev/"><img src="https://img.shields.io/badge/Keylime-2F5FA8?style=for-the-badge" alt="Keylime"/></a>
-<a href="https://ilia.ae/en/blog/infosec/kamailio-sbc-3cx-sip-security-opensips-docker/"><img src="https://img.shields.io/badge/Hardening%3A%20Lynis%2C%20OpenSCAP-3A3A3A?style=for-the-badge" alt="Hardening: Lynis, OpenSCAP"/></a>
+<a href="https://ilia.ae/en/blog/infosec/server-hardening-checklist-2019-what-survived/"><img src="https://img.shields.io/badge/Hardening%3A%20Lynis%2C%20OpenSCAP-3A3A3A?style=for-the-badge" alt="Hardening: Lynis, OpenSCAP"/></a>
 <a href="https://learn.microsoft.com/mem/intune/"><img src="https://img.shields.io/badge/Intune%20MDM-0078D4?style=for-the-badge" alt="Intune MDM"/></a>
 <a href="https://ilia.ae/en/blog/infosec/openbao-secrets-store/"><img src="https://img.shields.io/badge/Shamir%27s%20Secret%20Sharing-2F2F2F?style=for-the-badge" alt="Shamir's Secret Sharing"/></a>
 <a href="https://github.com/vxcontrol/pentagi"><img src="https://img.shields.io/badge/AI%20red%20team%20%C2%B7%20PentAGI-B71C1C?style=for-the-badge" alt="AI red team · PentAGI"/></a>
@@ -211,7 +211,7 @@
 <a href="https://ilia.ae/en/blog/infosec/kamailio-sbc-3cx-sip-security-opensips-docker/"><img src="https://img.shields.io/badge/RTPEngine-5D2A8C?style=for-the-badge" alt="RTPEngine"/></a>
 <a href="https://www.rfc-editor.org/rfc/rfc3550"><img src="https://img.shields.io/badge/RTP%20%C2%B7%20RTCP-555555?style=for-the-badge" alt="RTP · RTCP"/></a>
 <a href="https://www.rfc-editor.org/rfc/rfc5630"><img src="https://img.shields.io/badge/SIP%20over%20TLS-1B4DD1?style=for-the-badge" alt="SIP over TLS"/></a>
-<a href="https://www.rfc-editor.org/rfc/rfc3711"><img src="https://img.shields.io/badge/SRTP-1B4DD1?style=for-the-badge" alt="SRTP"/></a>
+<a href="https://ilia.ae/en/blog/infosec/encryption-map-mail-voice-chat-remote-desktop/"><img src="https://img.shields.io/badge/SRTP-1B4DD1?style=for-the-badge" alt="SRTP"/></a>
 <a href="https://datatracker.ietf.org/doc/html/rfc6189"><img src="https://img.shields.io/badge/ZRTP-1B4DD1?style=for-the-badge" alt="ZRTP"/></a>
 <a href="https://datatracker.ietf.org/doc/html/rfc5764"><img src="https://img.shields.io/badge/DTLS--SRTP-1B4DD1?style=for-the-badge" alt="DTLS-SRTP"/></a>
 <a href="https://www.kamailio.org/docs/modules/stable/modules/dmq.html"><img src="https://img.shields.io/badge/Kamailio%20DMQ%20cluster-5D2A8C?style=for-the-badge" alt="Kamailio DMQ cluster"/></a>
@@ -228,7 +228,7 @@
 <p>
 <a href="https://www.emqx.com"><img src="https://img.shields.io/badge/EMQX-6E44FF?style=for-the-badge&logo=emqx&logoColor=white" alt="EMQX"/></a>
 <a href="https://mqtt.org/"><img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"/></a>
-<a href="https://kafka.apache.org"><img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka"/></a>
+<a href="https://ilia.ae/en/blog/digital/overkill-stack-fintech-prototype-where-to-start/"><img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka"/></a>
 <a href="https://www.rabbitmq.com/"><img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ"/></a>
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/></a>
 <a href="https://ilia.ae/en/blog/digital/rocketchat-voice-tester/"><img src="https://img.shields.io/badge/Rocket.Chat-F5455C?style=for-the-badge&logo=rocketdotchat&logoColor=white" alt="Rocket.Chat"/></a>
@@ -259,10 +259,10 @@
 <a href="https://ilia.ae/en/blog/infosec/fb-agent-fluent-bit-linux-go/"><img src="https://img.shields.io/badge/VictoriaLogs-621773?style=for-the-badge&logo=victoriametrics&logoColor=white" alt="VictoriaLogs"/></a>
 <a href="https://ilia.ae/en/blog/infosec/fb-agent-fluent-bit-linux-go/"><img src="https://img.shields.io/badge/Fluent%20Bit-49BDA5?style=for-the-badge&logo=fluentbit&logoColor=white" alt="Fluent Bit"/></a>
 <a href="https://github.com/louislam/uptime-kuma"><img src="https://img.shields.io/badge/Uptime%20Kuma-5CDD8B?style=for-the-badge&logo=uptimekuma&logoColor=black" alt="Uptime Kuma"/></a>
-<a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
+<a href="https://ilia.ae/en/blog/digital/overkill-stack-fintech-prototype-where-to-start/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
 <a href="https://mariadb.org/"><img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"/></a>
 <a href="https://ilia.ae/en/blog/digital/rocketchat-deploy-toolkit-server-management/"><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/></a>
-<a href="https://redis.io"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/></a>
+<a href="https://ilia.ae/en/blog/digital/fintech-prototype-infrastructure-five-servers/"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/></a>
 <a href="https://www.influxdata.com/"><img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white" alt="InfluxDB"/></a>
 <a href="https://opensearch.org"><img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white" alt="OpenSearch"/></a>
 <a href="https://www.metabase.com"><img src="https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white" alt="Metabase"/></a>
@@ -300,7 +300,7 @@
 <a href="https://greatscottgadgets.com/hackrf/"><img src="https://img.shields.io/badge/SDR%3A%20HackRF%2C%20RTL--SDR-333333?style=for-the-badge" alt="SDR: HackRF, RTL-SDR"/></a>
 <a href="https://github.com/g4klx/MMDVMHost"><img src="https://img.shields.io/badge/DMR%20%C2%B7%20MMDVM-555555?style=for-the-badge" alt="DMR · MMDVM"/></a>
 <a href="https://www.starlink.com"><img src="https://img.shields.io/badge/Starlink-000000?style=for-the-badge" alt="Starlink"/></a>
-<a href="https://openwrt.org"><img src="https://img.shields.io/badge/OpenWrt-00B5E2?style=for-the-badge&logo=openwrt&logoColor=white" alt="OpenWrt"/></a>
+<a href="https://ilia.ae/en/blog/infosec/workstation-leaks-topology-kill-switch-gsm-gateway/"><img src="https://img.shields.io/badge/OpenWrt-00B5E2?style=for-the-badge&logo=openwrt&logoColor=white" alt="OpenWrt"/></a>
 <a href="https://www.raspberrypi.com/"><img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"/></a>
 <a href="https://ilia.ae/en/blog/digital/ble-kz-esp32-presence-tracker/"><img src="https://img.shields.io/badge/M5Stack-E00000?style=for-the-badge" alt="M5Stack"/></a>
 <a href="https://ilia.ae/en/blog/digital/lilygo-t-connect-pro-esp32-firmware/"><img src="https://img.shields.io/badge/LILYGO-333333?style=for-the-badge" alt="LILYGO"/></a>
@@ -351,16 +351,16 @@
 
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
+<a href="https://ilia.ae/en/blog/finance/interbank-matching-platform-sme-rejections/"><img src="assets/posts/en-a90181a34c.svg" alt="One bank’s rejection, another bank’s lead: building an interbank matching platform for SMEs" width="49%"/></a>
 <a href="https://ilia.ae/en/blog/manager/risk-matrix-board-question/"><img src="assets/posts/en-3bc6fee375.svg" alt="A risk matrix can’t answer the question your board actually asks" width="49%"/></a>
+</p>
+<p align="center">
 <a href="https://ilia.ae/en/blog/manager/corporate-culture-and-automation/"><img src="assets/posts/en-be1f26eca1.svg" alt="Expensive IT systems don’t prevent failures: corporate culture and automation" width="49%"/></a>
-</p>
-<p align="center">
 <a href="https://ilia.ae/en/blog/digital/asterisk-monitoring-homer-sip-agent-part-2/"><img src="assets/posts/en-865f6410e2.svg" alt="Asterisk Monitoring with Homer: SIP Agent, Part 2" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/infosec/latin-america-regulations-for-tech-companies/"><img src="assets/posts/en-b3740b5557.svg" alt="Latin America regulations for tech companies: Brazil, Mexico, Colombia, Chile, Argentina and Peru" width="49%"/></a>
 </p>
 <p align="center">
+<a href="https://ilia.ae/en/blog/infosec/latin-america-regulations-for-tech-companies/"><img src="assets/posts/en-b3740b5557.svg" alt="Latin America regulations for tech companies: Brazil, Mexico, Colombia, Chile, Argentina and Peru" width="49%"/></a>
 <a href="https://ilia.ae/en/blog/infosec/russia-regulations-for-tech-companies/"><img src="assets/posts/en-91657425e9.svg" alt="Russia regulations for tech companies: 152-FZ, critical infrastructure, e-documents, signatures and the Bank of Russia" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/infosec/cis-regulations-for-tech-companies/"><img src="assets/posts/en-80ad22a680.svg" alt="CIS regulations for tech companies: Kazakhstan, Uzbekistan, Kyrgyzstan, Belarus, Armenia and Azerbaijan" width="49%"/></a>
 </p>
 <!-- BLOG-POST-LIST:END -->
 

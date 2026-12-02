@@ -21,6 +21,11 @@ TXT = {"en": dict(c="contributions in a year", a="active days", k="longest strea
                   r="public repos", s="stars", ),
        "ru": dict(c="вклад за год", a="активных дней", k="серия подряд, дней", w="лучшая неделя",
                   r="открытых репозиториев", s="звёзд")}
+try:  # zh / ar labels live in l10n.py next to build.py
+    import l10n
+    TXT.update(l10n.STATS)
+except ImportError:
+    pass
 
 
 def fetch():
@@ -59,7 +64,7 @@ def svg(d, lang):
             out.append(f'<line x1="{cw*k:.1f}" y1="18" x2="{cw*k:.1f}" y2="56" stroke="#888888" stroke-opacity="0.18"/>')
         out.append(f'<text x="{cx:.1f}" y="38" font-size="20" font-weight="800" fill="{acc}" '
                    f'text-anchor="middle">{_fmt(d[key], lang)}</text>')
-        out.append(f'<text x="{cx:.1f}" y="56" font-size="10.5" fill="{sub}" text-anchor="middle">{t[key]}</text>')
+        out.append(f'<text x="{cx:.1f}" y="56" font-size="10.5" fill="{sub}" text-anchor="middle"{" direction=\"rtl\"" if lang == "ar" else ""}>{t[key]}</text>')
     out.append("</svg>")
     return "\n".join(out)
 

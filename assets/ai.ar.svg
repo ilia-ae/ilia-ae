@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="898" direction="rtl" y="16" font-size="11.5" font-weight="600" fill="#9aa0a6" letter-spacing="0">محرّك ذكاء اصطناعي خاص</text>
+<rect x="0.5" y="30" width="194" height="74" rx="12" fill="#4D82E8" fill-opacity="0.10" stroke="#4D82E8" stroke-opacity="0.6"/>
+<text x="97.5" y="62" font-size="16" font-weight="700" fill="#4D82E8" text-anchor="middle" direction="rtl">العتاد</text>
+<text x="97.5" y="84" font-size="12" fill="#9aa0a6" text-anchor="middle" direction="rtl">عقدة GPU وخوادم خاصة</text>
+<path d="M203 67.0 h22" stroke="#4D82E8" stroke-width="2"/>
+<path d="M223 62.0 l7 5 l-7 5" fill="none" stroke="#4D82E8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="235.5" y="30" width="194" height="74" rx="12" fill="#4D82E8" fill-opacity="0.10" stroke="#4D82E8" stroke-opacity="0.6"/>
+<text x="332.5" y="62" font-size="16" font-weight="700" fill="#4D82E8" text-anchor="middle" direction="rtl">الخدمات</text>
+<text x="332.5" y="84" font-size="12" fill="#9aa0a6" text-anchor="middle" direction="rtl">نماذج وMCP وذاكرة</text>
+<path d="M438 67.0 h22" stroke="#4D82E8" stroke-width="2"/>
+<path d="M458 62.0 l7 5 l-7 5" fill="none" stroke="#4D82E8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="470.5" y="30" width="194" height="74" rx="12" fill="#4D82E8" fill-opacity="0.10" stroke="#4D82E8" stroke-opacity="0.6"/>
+<text x="567.5" y="62" font-size="16" font-weight="700" fill="#4D82E8" text-anchor="middle" direction="rtl">البرمجيات</text>
+<text x="567.5" y="84" font-size="12" fill="#9aa0a6" text-anchor="middle" direction="rtl">وكلاء وأدوات</text>
+<path d="M673 67.0 h22" stroke="#4D82E8" stroke-width="2"/>
+<path d="M693 62.0 l7 5 l-7 5" fill="none" stroke="#4D82E8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="705.5" y="30" width="194" height="74" rx="12" fill="#4D82E8" fill-opacity="0.10" stroke="#4D82E8" stroke-opacity="0.6"/>
+<text x="802.5" y="62" font-size="16" font-weight="700" fill="#4D82E8" text-anchor="middle" direction="rtl">المستخدمون</text>
+<text x="802.5" y="84" font-size="12" fill="#9aa0a6" text-anchor="middle" direction="rtl">الفريق والعملاء</text>
+<path d="M450.0 104 V140 M142.0 140 H758.0" fill="none" stroke="#888888" stroke-opacity="0.45" stroke-width="1.5"/>
+<path d="M142.0 140 V156" stroke="#888888" stroke-opacity="0.45" stroke-width="1.5"/><circle cx="142.0" cy="156" r="3" fill="#4D82E8"/>
+<path d="M450.0 140 V156" stroke="#888888" stroke-opacity="0.45" stroke-width="1.5"/><circle cx="450.0" cy="156" r="3" fill="#4D82E8"/>
+<path d="M758.0 140 V156" stroke="#888888" stroke-opacity="0.45" stroke-width="1.5"/><circle cx="758.0" cy="156" r="3" fill="#4D82E8"/>
+<rect x="0.5" y="162" width="283" height="109" rx="12" fill="#888888" fill-opacity="0.04" stroke="#88888850"/>
+<rect x="0.5" y="178" width="4" height="77" rx="2" fill="#4D82E8"/>
+<text x="264" direction="rtl" y="194" font-size="15" font-weight="700" fill="#4D82E8">الوكلاء</text>
+<text x="264" direction="rtl" y="220" font-size="13" fill="#9aa0a6">يديرون البنية التحتية والاتصالات</text>
+<rect x="308.5" y="162" width="283" height="109" rx="12" fill="#888888" fill-opacity="0.04" stroke="#88888850"/>
+<rect x="308.5" y="178" width="4" height="77" rx="2" fill="#4D82E8"/>
+<text x="572" direction="rtl" y="194" font-size="15" font-weight="700" fill="#4D82E8">فريق أحمر ذاتي</text>
+<text x="572" direction="rtl" y="220" font-size="13" fill="#9aa0a6">أنظمة تهاجم خدماتنا بنفسها</text>
+<text x="572" direction="rtl" y="240" font-size="13" fill="#9aa0a6">وتكشف الثغرات قبل المهاجمين</text>
+<rect x="616.5" y="162" width="283" height="109" rx="12" fill="#888888" fill-opacity="0.04" stroke="#88888850"/>
+<rect x="616.5" y="178" width="4" height="77" rx="2" fill="#4D82E8"/>
+<text x="880" direction="rtl" y="194" font-size="15" font-weight="700" fill="#4D82E8">قسم تقنية المعلومات</text>
+<text x="880" direction="rtl" y="220" font-size="13" fill="#9aa0a6">تنظيم عمل القسم</text>
+<text x="880" direction="rtl" y="240" font-size="13" fill="#9aa0a6">بالذكاء الاصطناعي</text>
+</svg>
