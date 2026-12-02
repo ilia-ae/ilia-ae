@@ -59,26 +59,26 @@ TR = {
         "virtual machines": "虚拟机",
         # products
         "AI voice assistant that walks every employee through business processes in real time":
-            "用语音实时引导每位员工完成业务流程的 AI 助手",
+            "用语音实时引导每位员工|完成业务流程的 AI 助手",
         "Independent weekly report on your development: does it work, is it moving, how fast":
-            "独立的每周研发报告：能不能用、有没有进展、进展多快",
+            "独立的每周研发报告：|能不能用、有没有进展、|进展多快",
         "Connection audit: IP, DNS, censorship, WebRTC and DNS leaks, fingerprint, all in the browser":
-            "连接审计：IP、DNS、封锁、WebRTC 与 DNS 泄露、浏览器指纹，全部在浏览器中完成",
+            "连接审计：IP、DNS、封锁、|WebRTC 与 DNS 泄露、|浏览器指纹，|全部在浏览器中完成",
         "Private secure cloud: isolated perimeter, virtual desktops, protected comms, panic button":
-            "私有安全云：隔离边界、虚拟桌面、加密通信、紧急按钮",
+            "私有安全云：隔离边界、|虚拟桌面、加密通信、|紧急按钮",
         # open source
         "Approve Vaultwarden logins from your phone, signed end to end. iOS and Android.":
-            "在手机上批准 Vaultwarden 登录，端到端签名。支持 iOS 和 Android。",
+            "在手机上批准 Vaultwarden 登录，|端到端签名。支持 iOS 和 Android。",
         "A macOS app that unlocks WireGuard configs with a tap of a YubiKey.":
-            "macOS 应用：轻触 YubiKey 即可解锁 WireGuard 配置。",
+            "macOS 应用：轻触 YubiKey 即可解锁|WireGuard 配置。",
         "Proof of source-code authorship: cryptographic timestamps anchored in Bitcoin and Base.":
-            "源代码著作权证明：锚定在 Bitcoin 和 Base 上的加密时间戳。",
+            "源代码著作权证明：|锚定在 Bitcoin 和 Base 上的加密时间戳。",
         "A single-binary Fluent Bit manager for Linux log shipping, VictoriaLogs-compatible.":
-            "单文件 Fluent Bit 管理器，用于 Linux 日志采集，兼容 VictoriaLogs。",
+            "单文件 Fluent Bit 管理器，|用于 Linux 日志采集，兼容 VictoriaLogs。",
         "An Aliro NFC access controller on ESP32-S3 and PN532, provisioned over Matter.":
-            "基于 ESP32-S3 和 PN532 的 Aliro NFC 门禁控制器，通过 Matter 配置。",
+            "基于 ESP32-S3 和 PN532 的 Aliro NFC|门禁控制器，通过 Matter 配置。",
         "A Home Assistant integration for the Klipsch Flexus CORE 300 soundbar.":
-            "Klipsch Flexus CORE 300 条形音箱的 Home Assistant 集成。",
+            "Klipsch Flexus CORE 300 条形音箱的|Home Assistant 集成。",
     },
     "ar": {
         "Products": "المنتجات",
@@ -141,7 +141,7 @@ def tr(lang, en, ru=None):
         return en
     if lang == "ru":
         return ru if ru is not None else en
-    return TR[lang][en]  # KeyError = a string is missing a translation
+    return TR[lang][en]  # "|" = manual line break in a card (Chinese has no spaces to wrap on); KeyError = a string is missing a translation
 
 
 T = {

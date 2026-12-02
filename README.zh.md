@@ -385,15 +385,15 @@
 
 <p align="center">
 <a href="https://ilia.ae/en/blog/infosec/vault-approver-vaultwarden-login/"><img src="assets/cards/vaultwarden.zh.svg" alt="vaultwarden: 在手机上批准 Vaultwarden 登录，端到端签名。支持 iOS 和 Android。" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/infosec/wireguard-yubikey-manager-hardware-backed-vpn-security/"><img src="assets/cards/wg-yubikey-manager.zh.svg" alt="wg-yubikey-manager: macOS 应用：轻触 YubiKey 即可解锁 WireGuard 配置。" width="49%"/></a>
+<a href="https://ilia.ae/en/blog/infosec/wireguard-yubikey-manager-hardware-backed-vpn-security/"><img src="assets/cards/wg-yubikey-manager.zh.svg" alt="wg-yubikey-manager: macOS 应用：轻触 YubiKey 即可解锁WireGuard 配置。" width="49%"/></a>
 </p>
 <p align="center">
 <a href="https://ilia.ae/en/blog/digital/prove-authorship-keep-rights-court/"><img src="assets/cards/deposit.mayday.software.zh.svg" alt="deposit.mayday.software: 源代码著作权证明：锚定在 Bitcoin 和 Base 上的加密时间戳。" width="49%"/></a>
 <a href="https://ilia.ae/en/blog/infosec/fb-agent-fluent-bit-linux-go/"><img src="assets/cards/fb-agent.zh.svg" alt="fb-agent: 单文件 Fluent Bit 管理器，用于 Linux 日志采集，兼容 VictoriaLogs。" width="49%"/></a>
 </p>
 <p align="center">
-<a href="https://ilia.ae/en/projects/apple-homekey-pm3-reader/"><img src="assets/cards/aliro-mayday.zh.svg" alt="aliro-mayday: 基于 ESP32-S3 和 PN532 的 Aliro NFC 门禁控制器，通过 Matter 配置。" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/digital/klipsch-flexus-home-assistant-integration/"><img src="assets/cards/klipsch_flexus.zh.svg" alt="klipsch_flexus: Klipsch Flexus CORE 300 条形音箱的 Home Assistant 集成。" width="49%"/></a>
+<a href="https://ilia.ae/en/projects/apple-homekey-pm3-reader/"><img src="assets/cards/aliro-mayday.zh.svg" alt="aliro-mayday: 基于 ESP32-S3 和 PN532 的 Aliro NFC门禁控制器，通过 Matter 配置。" width="49%"/></a>
+<a href="https://ilia.ae/en/blog/digital/klipsch-flexus-home-assistant-integration/"><img src="assets/cards/klipsch_flexus.zh.svg" alt="klipsch_flexus: Klipsch Flexus CORE 300 条形音箱的Home Assistant 集成。" width="49%"/></a>
 </p>
 
 <a name="stats"></a>
