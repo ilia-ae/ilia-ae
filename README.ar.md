@@ -12,8 +12,8 @@
 
 <p align="center">
 <a href="https://ilia.ae/en/home/"><img src="https://img.shields.io/badge/ilia.ae-1B4DD1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ilia.ae"/></a>
-<a href="https://ilia.ae/blog/"><img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D8%AF%D9%88%D9%86%D8%A9-2B2A28?style=for-the-badge&logo=rss&logoColor=white" alt="المدونة"/></a>
-<a href="https://ilia.ae/en/feedback/"><img src="https://img.shields.io/badge/%D8%A7%D8%AD%D8%AC%D8%B2%20%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9-0F9D58?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="احجز مكالمة"/></a>
+<a href="https://ilia.ae/blog/"><img src="assets/btn/ar-blog.svg" alt="المدونة"/></a>
+<a href="https://ilia.ae/en/feedback/"><img src="assets/btn/ar-call.svg" alt="احجز مكالمة"/></a>
 </p>
 
 <p align="center"><a href="#what">مجالات عملي</a> · <a href="#stack">التقنيات</a> · <a href="#writing">المقالات</a> · <a href="#products">المنتجات</a> · <a href="#open-source">المصدر المفتوح</a> · <a href="#stats">الإحصاءات</a></p>
