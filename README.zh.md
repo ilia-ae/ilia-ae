@@ -351,16 +351,16 @@
 
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
-<a href="https://ilia.ae/en/blog/finance/interbank-matching-platform-sme-rejections/"><img src="assets/posts/zh-a90181a34c.svg" alt="One bank’s rejection, another bank’s lead: building an interbank matching platform for SMEs" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/manager/risk-matrix-board-question/"><img src="assets/posts/zh-3bc6fee375.svg" alt="A risk matrix can’t answer the question your board actually asks" width="49%"/></a>
+<a href="https://ilia.ae/en/blog/infosec/encryption-map-mail-voice-chat-remote-desktop/"><img src="assets/posts/zh-7caf3ee4d8.svg" alt="Mail, voice, chat and remote desktop inside the perimeter: an encryption map per service" width="49%"/></a>
+<a href="https://ilia.ae/en/blog/infosec/measuring-biometric-far-frr-trials/"><img src="assets/posts/zh-cc152c6fcd.svg" alt="FAR 0.00001%: how to actually measure biometric error rates and how many trials it takes" width="49%"/></a>
 </p>
 <p align="center">
-<a href="https://ilia.ae/en/blog/manager/corporate-culture-and-automation/"><img src="assets/posts/zh-be1f26eca1.svg" alt="Expensive IT systems don’t prevent failures: corporate culture and automation" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/digital/asterisk-monitoring-homer-sip-agent-part-2/"><img src="assets/posts/zh-865f6410e2.svg" alt="Asterisk Monitoring with Homer: SIP Agent, Part 2" width="49%"/></a>
+<a href="https://ilia.ae/en/blog/finance/stop-factor-library-three-banks/"><img src="assets/posts/zh-b9a3eb8e86.svg" alt="One stop-factor library for three banks: normalising bank risk models into a single scoring" width="49%"/></a>
+<a href="https://ilia.ae/en/blog/manager/showing-risk-to-executives-tornado-chart/"><img src="assets/posts/zh-66508b2dc3.svg" alt="Showing risk to executives: percentiles, tolerance and the tornado chart" width="49%"/></a>
 </p>
 <p align="center">
-<a href="https://ilia.ae/en/blog/infosec/latin-america-regulations-for-tech-companies/"><img src="assets/posts/zh-b3740b5557.svg" alt="Latin America regulations for tech companies: Brazil, Mexico, Colombia, Chile, Argentina and Peru" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/infosec/russia-regulations-for-tech-companies/"><img src="assets/posts/zh-91657425e9.svg" alt="Russia regulations for tech companies: 152-FZ, critical infrastructure, e-documents, signatures and the Bank of Russia" width="49%"/></a>
+<a href="https://ilia.ae/en/blog/infosec/biometric-authentication-as-a-service/"><img src="assets/posts/zh-dfd3d96415.svg" alt="Biometric authentication as a service: the architecture we built in 2019 and what aged badly" width="49%"/></a>
+<a href="https://ilia.ae/en/blog/infosec/siem-detection-metrics-post-mortem/"><img src="assets/posts/zh-1666b120bd.svg" alt="97% detection, 3% false positives: how not to state SIEM metrics (a post-mortem of my own claim)" width="49%"/></a>
 </p>
 <!-- BLOG-POST-LIST:END -->
 
