@@ -351,16 +351,16 @@
 
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
+<a href="https://ilia.ae/en/blog/manager/biometric-system-reviewer-findings/"><img src="assets/posts/en-505d01f433.svg" alt="Nine reviewer findings on a biometric system: prove it, redo it or concede it" width="49%"/></a>
 <a href="https://ilia.ae/en/blog/infosec/encryption-map-mail-voice-chat-remote-desktop/"><img src="assets/posts/en-7caf3ee4d8.svg" alt="Mail, voice, chat and remote desktop inside the perimeter: an encryption map per service" width="49%"/></a>
+</p>
+<p align="center">
 <a href="https://ilia.ae/en/blog/infosec/measuring-biometric-far-frr-trials/"><img src="assets/posts/en-cc152c6fcd.svg" alt="FAR 0.00001%: how to actually measure biometric error rates and how many trials it takes" width="49%"/></a>
-</p>
-<p align="center">
 <a href="https://ilia.ae/en/blog/finance/stop-factor-library-three-banks/"><img src="assets/posts/en-b9a3eb8e86.svg" alt="One stop-factor library for three banks: normalising bank risk models into a single scoring" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/manager/showing-risk-to-executives-tornado-chart/"><img src="assets/posts/en-66508b2dc3.svg" alt="Showing risk to executives: percentiles, tolerance and the tornado chart" width="49%"/></a>
 </p>
 <p align="center">
+<a href="https://ilia.ae/en/blog/manager/showing-risk-to-executives-tornado-chart/"><img src="assets/posts/en-66508b2dc3.svg" alt="Showing risk to executives: percentiles, tolerance and the tornado chart" width="49%"/></a>
 <a href="https://ilia.ae/en/blog/infosec/biometric-authentication-as-a-service/"><img src="assets/posts/en-dfd3d96415.svg" alt="Biometric authentication as a service: the architecture we built in 2019 and what aged badly" width="49%"/></a>
-<a href="https://ilia.ae/en/blog/infosec/siem-detection-metrics-post-mortem/"><img src="assets/posts/en-1666b120bd.svg" alt="97% detection, 3% false positives: how not to state SIEM metrics (a post-mortem of my own claim)" width="49%"/></a>
 </p>
 <!-- BLOG-POST-LIST:END -->
 

@@ -351,16 +351,16 @@
 
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
+<a href="https://ilia.ae/articles/management/devyat-zamechanij-k-biometricheskomu-pak/"><img src="assets/posts/ru-d9a7c4eb92.svg" alt="Девять замечаний к биометрическому ПАК: доказать, доделать или признать – как выбрать ответ на каждое" width="49%"/></a>
 <a href="https://ilia.ae/articles/security/karta-shifrovaniya-pochta-golos-chat-rdp/"><img src="assets/posts/ru-1304155e70.svg" alt="Почта, голос, чат и удалённый стол внутри периметра: карта шифрования по сервисам" width="49%"/></a>
+</p>
+<p align="center">
 <a href="https://ilia.ae/articles/security/kak-izmeryat-far-frr-biometrii/"><img src="assets/posts/ru-d2733c8af2.svg" alt="FAR 0,00001%: как на самом деле измерять ошибки биометрии и сколько для этого нужно попыток" width="49%"/></a>
-</p>
-<p align="center">
 <a href="https://ilia.ae/articles/finansy/edinaya-biblioteka-stop-faktorov-treh-bankov/"><img src="assets/posts/ru-d9bd988b80.svg" alt="Единая библиотека стоп-факторов: как свести риск-модели трёх банков в один скоринг" width="49%"/></a>
-<a href="https://ilia.ae/articles/management/kak-pokazat-riski-rukovoditelyu-tornado-diagramma/"><img src="assets/posts/ru-3f3b8898c0.svg" alt="Как показать риски руководителю: перцентили, толерантность и торнадо-диаграмма" width="49%"/></a>
 </p>
 <p align="center">
+<a href="https://ilia.ae/articles/management/kak-pokazat-riski-rukovoditelyu-tornado-diagramma/"><img src="assets/posts/ru-3f3b8898c0.svg" alt="Как показать риски руководителю: перцентили, толерантность и торнадо-диаграмма" width="49%"/></a>
 <a href="https://ilia.ae/articles/security/biometricheskaya-autentifikaciya-kak-servis/"><img src="assets/posts/ru-a6a7d4f714.svg" alt="Биометрическая аутентификация как сервис: архитектура 2019 года и что в ней устарело к 2026" width="49%"/></a>
-<a href="https://ilia.ae/articles/security/metriki-siem-97-procentov-razbor-oshibki/"><img src="assets/posts/ru-bb250268d6.svg" alt="97% обнаружения и 3% ложных: как не надо заявлять метрики SIEM (разбор собственной ошибки)" width="49%"/></a>
 </p>
 <!-- BLOG-POST-LIST:END -->
 
