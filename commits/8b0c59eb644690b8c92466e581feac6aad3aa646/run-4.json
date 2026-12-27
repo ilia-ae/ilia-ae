@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "repository": "github/ilia-ae",
+ "commit": "8b0c59eb644690b8c92466e581feac6aad3aa646",
+ "ref": "refs/heads/main",
+ "event": "push",
+ "actor": "automation",
+ "workflow": "ci",
+ "job": "checks",
+ "run": {
+  "number": "4",
+  "attempt": "1",
+  "url": "https://forgejo-ha.ilia.ae/github/ilia-ae/actions/runs/4"
+ },
+ "runner": "",
+ "tools": {
+  "image": "localhost/ci-ansible:8d441a3592e1",
+  "python": "3.13.18",
+  "ansible-core": "2.18.20",
+  "ansible-lint": "26.11.1",
+  "shellcheck": "0.10.0"
+ },
+ "started": "2026-12-27T05:30:44Z",
+ "finished": "2026-12-27T05:30:46Z",
+ "signature": {
+  "required": false,
+  "status": "unsigned",
+  "detail": "",
+  "commits_checked": 1,
+  "signers": [],
+  "not_good": [
+   {
+    "commit": "8b0c59eb644690b8c92466e581feac6aad3aa646",
+    "status": "unsigned",
+    "author": "ilia.ae <118334733+ilia-ae@users.noreply.github.com>",
+    "subject": "chore: refresh recent writing"
+   }
+  ],
+  "range_note": null,
+  "ok": true
+ },
+ "checks": [
+  {
+   "name": "python",
+   "command": "ci-check python",
+   "cwd": ".",
+   "exit_code": 0,
+   "result": "pass",
+   "seconds": 0.1,
+   "tail": [
+    "── python: 3 files",
+    "ok    l10n.py",
+    "ok    posts.py",
+    "ok    stats.py",
+    "python: 3 files, 0 new failures"
+   ]
+  }
+ ],
+ "result": "pass",
+ "reasons": []
+}
