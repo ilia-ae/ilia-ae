@@ -351,16 +351,16 @@
 
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
+<a href="https://ilia.ae/articles/management/proveryaemoe-trebovanie-kod-metod-avtomatizaciya-zrelost/"><img src="assets/posts/ru-74fa63e2de.svg" alt="Требование, которое можно проверить: код, метод верификации, уровень автоматизации и зрелость на примере финтех-прототипа 2020 года" width="49%"/></a>
 <a href="https://ilia.ae/articles/security/baza-reshenij-incidentov-aiops-rekomendatel/"><img src="assets/posts/ru-3925f2ff21.svg" alt="База решений инцидентов для дежурного админа: AIOps-рекомендатель, который мы проектировали в 2019, и как его делать сейчас" width="49%"/></a>
+</p>
+<p align="center">
 <a href="https://ilia.ae/articles/management/devyat-zamechanij-k-biometricheskomu-pak/"><img src="assets/posts/ru-d9a7c4eb92.svg" alt="Девять замечаний к биометрическому ПАК: доказать, доделать или признать – как выбрать ответ на каждое" width="49%"/></a>
-</p>
-<p align="center">
 <a href="https://ilia.ae/articles/security/karta-shifrovaniya-pochta-golos-chat-rdp/"><img src="assets/posts/ru-1304155e70.svg" alt="Почта, голос, чат и удалённый стол внутри периметра: карта шифрования по сервисам" width="49%"/></a>
-<a href="https://ilia.ae/articles/security/kak-izmeryat-far-frr-biometrii/"><img src="assets/posts/ru-d2733c8af2.svg" alt="FAR 0,00001%: как на самом деле измерять ошибки биометрии и сколько для этого нужно попыток" width="49%"/></a>
 </p>
 <p align="center">
+<a href="https://ilia.ae/articles/security/kak-izmeryat-far-frr-biometrii/"><img src="assets/posts/ru-d2733c8af2.svg" alt="FAR 0,00001%: как на самом деле измерять ошибки биометрии и сколько для этого нужно попыток" width="49%"/></a>
 <a href="https://ilia.ae/articles/finansy/edinaya-biblioteka-stop-faktorov-treh-bankov/"><img src="assets/posts/ru-d9bd988b80.svg" alt="Единая библиотека стоп-факторов: как свести риск-модели трёх банков в один скоринг" width="49%"/></a>
-<a href="https://ilia.ae/articles/management/kak-pokazat-riski-rukovoditelyu-tornado-diagramma/"><img src="assets/posts/ru-3f3b8898c0.svg" alt="Как показать риски руководителю: перцентили, толерантность и торнадо-диаграмма" width="49%"/></a>
 </p>
 <!-- BLOG-POST-LIST:END -->
 
